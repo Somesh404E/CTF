@@ -1,0 +1,2 @@
+SHA256(West-Wild-v1.1.ovf)= f31308964bb5facb35002c0a60fc8b59cff876e54da212be5e7dc4a04aea4a3c
+SHA256(West-Wild-v1.1-disk1.vmdk)= deae69f6aea9cfa30140e17648102571209277eda055b845361fb49cd968bcd4
